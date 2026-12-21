@@ -27,7 +27,7 @@
     "@apex/config": "workspace:*",
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
-    "typescript": "^7.0.2",
-    "vitest": "^5.0.1"
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
   }
 }
